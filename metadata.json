@@ -1,0 +1,6 @@
+{
+  "name": "Vera Store POS",
+  "description": "Total retail management suite with Google Sheets real-time sync, GST billing, and inventory tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
